@@ -1,0 +1,52 @@
+[
+  {
+    "role": "user",
+    "content": "comemrfer"
+  },
+  {
+    "role": "assistant",
+    "content": [
+      "Je comprends votre préoccupation. Pouvez-vous me décrire plus précisément vos symptômes (les signes que vous ressentez quand vous êtes malade) ? Par exemple : depuis quand les ressentez-vous, leur intensité, ce qui les déclenche ou les soulage ?\n\n (J'ai détecté que vous écriviez en pt)",
+      {
+        "sentiment": {
+          "label": "neutral",
+          "score": 0.7697836756706238
+        },
+        "emotion": {
+          "label": "neutral",
+          "score": 0.8073297142982483
+        },
+        "detected_emotions": [],
+        "needs_attention": false,
+        "empathic_response": "",
+        "dominant_emotion": "neutral",
+        "confidence": 0.8073297142982483
+      }
+    ]
+  },
+  {
+    "role": "user",
+    "content": "sfefefef"
+  },
+  {
+    "role": "assistant",
+    "content": [
+      "Je comprends votre préoccupation. Pouvez-vous me décrire plus précisément vos symptômes (les signes que vous ressentez quand vous êtes malade) ? Par exemple : depuis quand les ressentez-vous, leur intensité, ce qui les déclenche ou les soulage ?",
+      {
+        "sentiment": {
+          "label": "neutral",
+          "score": 0.5994075536727905
+        },
+        "emotion": {
+          "label": "neutral",
+          "score": 0.630905270576477
+        },
+        "detected_emotions": [],
+        "needs_attention": false,
+        "empathic_response": "",
+        "dominant_emotion": "neutral",
+        "confidence": 0.630905270576477
+      }
+    ]
+  }
+]
